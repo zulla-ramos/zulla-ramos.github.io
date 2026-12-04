@@ -186,6 +186,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   padding: 4px 0 4px 14px; margin: 18px 0;
 }
 .projeto-papel strong { color: var(--texto); }
+.metricas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0; }
+.metricas div {
+  background: var(--bg-2); border: 1px solid var(--borda); border-radius: 12px; padding: 14px 16px;
+  display: flex; flex-direction: column-reverse; gap: 2px;
+}
+.metricas dt { font-size: 0.8rem; color: var(--texto-2); line-height: 1.35; }
+.metricas dd { margin: 0; font: 700 1.5rem var(--fonte-titulo); color: var(--acento); }
+@media (max-width: 720px) { .metricas { grid-template-columns: repeat(2, 1fr); } }
 
 /* Projeto com vídeo e galeria */
 .projeto-completo { gap: 28px; }

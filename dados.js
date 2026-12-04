@@ -51,6 +51,34 @@ const PROJETOS = [
     ],
   },
   {
+    nome: "Brunao · Chatbot do TCC",
+    tipo: "Inteligência Artificial · Disciplina de IA (FACOM/UFMS)",
+    papel: "Trabalho em grupo de 3 pessoas. Fui o integrante com mais commits: defini as intenções e a persona, montei a base de conhecimento e o conjunto de teste, fiz a rodada de negativos difíceis, o aprofundamento e a avaliação final.",
+    resumo:
+      "Chatbot que tira dúvidas de alunos da UFMS sobre o TCC: como começar, orientador, prazos, banca, formatação e entrega. Dois classificadores treinados pelo grupo decidem se o bot deve responder e sobre qual tema; depois ele busca a resposta nos documentos oficiais (RAG) e um LLM redige o texto.",
+    metricas: [
+      { valor: "0,826", rotulo: "F1 macro ponta a ponta" },
+      { valor: "0,907", rotulo: "F1 do classificador de tema" },
+      { valor: "5,5%", rotulo: "falso aceite" },
+      { valor: "185", rotulo: "frases humanas de teste" },
+    ],
+    funcionalidades: [
+      "Classificação em cascata: escopo (responder, conversa social ou recusar) e tema (6 intenções)",
+      "Regressão logística com TF-IDF de caracteres, escolhida após comparação com rede neural (MLP)",
+      "Limiar de confiança: quando o bot não tem certeza, pergunta \"você quis dizer...?\"",
+      "RAG sobre a Resolução 595-Cograd/UFMS e o manual de TCC da FACOM",
+      "Fluxo orquestrado por grafo de estados com LangGraph e LLM via OpenRouter",
+      "Teste com frases reais de 19 pessoas de fora do grupo, coletadas por formulário",
+    ],
+    tecnologias: [
+      "Python", "scikit-learn", "LangGraph", "LLM", "RAG", "pandas", "Jupyter",
+    ],
+    links: [
+      { rotulo: "Código no GitHub", url: "https://github.com/zulla-ramos/IA-2026-02-TP-Chatbot" },
+      { rotulo: "Vídeo da apresentação", url: "https://drive.google.com/file/d/11lkUCApN5t_5wYjl-AnGTM3oxtnG5TQi/view?usp=sharing" },
+    ],
+  },
+  {
     nome: "AutoParts",
     tipo: "Loja virtual de peças · Disciplina de Programação Web (UFMS)",
     galeriaFormato: "paisagem",
@@ -77,7 +105,7 @@ const PROJETOS = [
       "Thymeleaf", "H2", "HTML", "CSS", "JavaScript",
     ],
     links: [
-      { rotulo: "Código no GitHub", url: "https://github.com/CaioMgn/SitePecasCarro" },
+      { rotulo: "Código no GitHub", url: "https://github.com/zulla-ramos/SitePecasCarro" },
     ],
   },
 ];

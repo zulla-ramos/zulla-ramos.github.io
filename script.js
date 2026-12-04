@@ -41,6 +41,7 @@ function renderProjetos() {
 
     const info = `
       <p class="projeto-resumo">${esc(p.resumo)}</p>
+      ${p.metricas?.length ? `<dl class="metricas">${p.metricas.map((m) => `<div><dt>${esc(m.rotulo)}</dt><dd>${esc(m.valor)}</dd></div>`).join("")}</dl>` : ""}
       ${p.papel ? `<p class="projeto-papel"><strong>Meu papel:</strong> ${esc(p.papel)}</p>` : ""}
       ${p.funcionalidades?.length ? `<ul class="funcionalidades">${p.funcionalidades.map((f) => `<li>${esc(f)}</li>`).join("")}</ul>` : ""}
       <ul class="tags">${p.tecnologias.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
