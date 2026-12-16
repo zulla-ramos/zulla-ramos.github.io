@@ -48,6 +48,7 @@ const PROJETOS = [
     links: [
       { rotulo: "Baixar na Play Store", url: "https://play.google.com/store/apps/details?id=com.rotly.app&referrer=utm_source%3Dportfolio%26utm_medium%3Dbotao%26utm_campaign%3Dportfolio", primario: true },
       { rotulo: "Site do Rotly", url: "https://rotly.web.app" },
+      { rotulo: "Apresentação no GitHub", url: "https://github.com/zulla-ramos/rotly-app" },
     ],
   },
   {
